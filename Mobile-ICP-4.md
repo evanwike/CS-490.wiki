@@ -23,38 +23,62 @@ Initially, this ICP was frustrating. It became much easier once I figured out ho
 ![](https://github.com/evanwike/CS-490/blob/master/Mobile/4/Screenshots/2.png)  
 _Location Activity_  
 
+***
+
 ![](https://github.com/evanwike/CS-490/blob/master/Mobile/4/Screenshots/3.png)  
 _Location services permission request callback function_  
+
+***
 
 ![](https://github.com/evanwike/CS-490/blob/master/Mobile/4/Screenshots/4.png)  
 _Checking for Location permissions and requesting them if they haven't yet been given_  
 
+***
+
 ![](https://github.com/evanwike/CS-490/blob/master/Mobile/4/Screenshots/5.png)  
 _Camera Activity_  
+
+***
 
 ![](https://github.com/evanwike/CS-490/blob/master/Mobile/4/Screenshots/6.png)  
 _Taking a picture_  
 
+***
+
 ![](https://github.com/evanwike/CS-490/blob/master/Mobile/4/Screenshots/7.png)  
 _Displaying the saved result_  
+
+***
 
 ![](https://github.com/evanwike/CS-490/blob/master/Mobile/4/Screenshots/8.png)  
 _Checking for permissions, requesting them if they haven't yet been given, and starting the camera intent once they've been provided_  
 
+***
+
 ![](https://github.com/evanwike/CS-490/blob/master/Mobile/4/Screenshots/9.png)  
 _Audio Recording Activity_  
+
+***
 
 ![](https://github.com/evanwike/CS-490/blob/master/Mobile/4/Screenshots/10.png)  
 _Accessing the media recorder and saving the recording_  
 
+***
+
 ![](https://github.com/evanwike/CS-490/blob/master/Mobile/4/Screenshots/11.png)  
 _Storage Activity_  
+
+***
 
 ![](https://github.com/evanwike/CS-490/blob/master/Mobile/4/Screenshots/12.png)  
 _Displaying the saved text_  
 
+***
+
 ![](https://github.com/evanwike/CS-490/blob/master/Mobile/4/Screenshots/13.png)  
 _Using an output stream to save the text input_  
+
+***
 
 ![](https://github.com/evanwike/CS-490/blob/master/Mobile/4/Screenshots/14.png)  
 _Using an input stream to access and display the previously saved file_
